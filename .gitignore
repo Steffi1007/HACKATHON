@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+node_modules/
+dist/
+test-results/
+playwright-report/
+/data/raw/
+/data/runtime/
+/data/processed/
+/models/*.safetensors
+!/models/occupancy.safetensors

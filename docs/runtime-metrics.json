@@ -1,0 +1,17 @@
+{
+  "deterministic_recommendations_local_http": {
+    "samples": 25,
+    "median_ms": 15.22,
+    "p95_ms": 27.3
+  },
+  "worker_to_sse_local": {
+    "samples": 12,
+    "median_ms": 143.76,
+    "p95_ms": 254.01
+  },
+  "worker_to_snapshot_http_local": {
+    "samples": 12,
+    "median_ms": 153.72,
+    "p95_ms": 270.5
+  }
+}

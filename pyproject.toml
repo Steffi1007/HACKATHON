@@ -1,0 +1,27 @@
+[project]
+name = "parkai"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "alembic>=1.15,<2",
+    "fastapi>=0.115,<1",
+    "networkx>=3.4,<4",
+    "sqlalchemy>=2,<3",
+    "uvicorn>=0.34,<1",
+]
+
+[dependency-groups]
+dev = ["httpx>=0.28,<1", "pytest>=8,<10"]
+vision = [
+    "numpy>=2,<3",
+    "opencv-python-headless>=4.11,<5",
+    "pandas>=2.2,<4",
+    "pillow>=11,<14",
+    "safetensors>=0.5,<1",
+    "torch==2.8.0",
+    "torchvision==0.23.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

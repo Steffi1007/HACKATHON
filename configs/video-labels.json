@@ -1,0 +1,44 @@
+{
+  "method": "Lecture manuelle des bandes de vignettes et des vues larges avant analyse des prédictions. F = libre, O = occupée, ? = manœuvre ou occultation ambiguë. Une ligne correspond à une place.",
+  "A": {
+    "times": [0, 4, 8, 12, 16, 20, 24, 27.5],
+    "places": {
+      "A01": "FFFFFFFF", "A02": "OOOOOOOO", "A03": "OOOOOOOO", "A04": "OO?FFFFF",
+      "A05": "OOO?FFFF", "A06": "?OOO?OOO", "A07": "FF?OOOOO", "A08": "OOOOOOOO",
+      "B01": "OOOOOOO?", "B02": "FFFFFFFF", "B03": "OOOOOOOO", "B04": "OOOOOOOO",
+      "B05": "OOOOOOOO", "B06": "OOOOOOOO", "B07": "OOOOOOOO", "B08": "OOOOOOOO"
+    },
+    "dense": [
+      {"place": "A04", "start": 5, "step": 0.5, "labels": "OO???????F"},
+      {"place": "A07", "start": 5, "step": 0.5, "labels": "F?????????"},
+      {"place": "A05", "start": 10, "step": 0.5, "labels": "OO?????????FF"}
+    ],
+    "transitions": [
+      {"place": "A04", "to": "free", "first_clear_s": 9.5, "until_s": 14},
+      {"place": "A05", "to": "free", "first_clear_s": 15.5, "until_s": 20}
+    ]
+  },
+  "B": {
+    "times": [0, 2, 4, 6, 8, 10, 12, 14],
+    "places": {
+      "A01": "OOOOOOOO", "A02": "OOOOOOOO", "A03": "OOOOOOOO", "A04": "OOOOOOOO",
+      "A05": "OOOOOOOO", "A06": "OOOOOOOO", "A07": "OOOOOOOO", "A08": "OOOOOOOO",
+      "B01": "OOOOOOOO", "B02": "OOOOOOOO", "B03": "OOOOOOOO", "B04": "OOOOOOOO",
+      "B05": "OO?OOOOO", "B06": "FFFOOOOO", "B07": "OOFFFOOO", "B08": "OOFFOOOO"
+    },
+    "dense": [
+      {"place": "B06", "start": 2, "step": 0.5, "labels": "FFFFFFOOOO"},
+      {"place": "B07", "start": 2, "step": 0.5, "labels": "OF?FF?FFFF"},
+      {"place": "B08", "start": 2, "step": 0.5, "labels": "OOF?FF?FFF"},
+      {"place": "B07", "start": 7, "step": 0.5, "labels": "F?FFOOOO"},
+      {"place": "B08", "start": 7, "step": 0.5, "labels": "FFOOOOOO"}
+    ],
+    "transitions": [
+      {"place": "B06", "to": "occupied", "first_clear_s": 5, "until_s": 8},
+      {"place": "B07", "to": "free", "first_clear_s": 2.5, "until_s": 8.5},
+      {"place": "B07", "to": "occupied", "first_clear_s": 9, "until_s": 14},
+      {"place": "B08", "to": "free", "first_clear_s": 3, "until_s": 7.5},
+      {"place": "B08", "to": "occupied", "first_clear_s": 8, "until_s": 14}
+    ]
+  }
+}

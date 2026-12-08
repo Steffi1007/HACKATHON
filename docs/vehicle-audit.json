@@ -1,0 +1,45 @@
+{
+  "source": "https://github.com/gor3a/vehicle-makes-models/releases/tag/v1.0.3",
+  "license": "ODbL",
+  "units": "mm",
+  "archive_sha256": "bcd32c0a0791e8c38b7749ee0420cd04e043ad3bc039e8be1d229950c6357ef2",
+  "rows": 31520,
+  "rows_passing_screening": 29510,
+  "dimensions": {
+    "length_mm": {
+      "numeric": 29799,
+      "missing": 1721,
+      "outside_screening_range": 32,
+      "min": 5.0,
+      "max": 119177.0,
+      "screening_range_mm": [
+        2400,
+        6700
+      ]
+    },
+    "width_mm": {
+      "numeric": 29796,
+      "missing": 1724,
+      "outside_screening_range": 126,
+      "min": 3.0,
+      "max": 52629.0,
+      "screening_range_mm": [
+        1100,
+        2500
+      ]
+    },
+    "height_mm": {
+      "numeric": 29713,
+      "missing": 1807,
+      "outside_screening_range": 43,
+      "min": 18.0,
+      "max": 155702.0,
+      "screening_range_mm": [
+        950,
+        2900
+      ]
+    }
+  },
+  "selected": 14,
+  "ambiguous_dimensions_by_model": 1236
+}

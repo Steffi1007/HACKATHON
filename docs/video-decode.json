@@ -1,0 +1,70 @@
+[
+  {
+    "file": "parking_1920_1080.mp4",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 30.0,
+    "frame_count": 849,
+    "decoded_frames": [
+      0,
+      169,
+      339,
+      509,
+      679,
+      832
+    ]
+  },
+  {
+    "file": "carPark2.mp4",
+    "resolution": [
+      1280,
+      720
+    ],
+    "fps": 25.012632642748862,
+    "frame_count": 330,
+    "decoded_frames": [
+      0,
+      66,
+      132,
+      198,
+      264,
+      323
+    ]
+  },
+  {
+    "file": "carPark3.mp4",
+    "resolution": [
+      1280,
+      720
+    ],
+    "fps": 30.0,
+    "frame_count": 646,
+    "decoded_frames": [
+      0,
+      129,
+      258,
+      387,
+      516,
+      633
+    ]
+  },
+  {
+    "file": "parking_cctv.mp4",
+    "resolution": [
+      2560,
+      1440
+    ],
+    "fps": 29.97,
+    "frame_count": 432,
+    "decoded_frames": [
+      0,
+      86,
+      172,
+      259,
+      345,
+      423
+    ]
+  }
+]

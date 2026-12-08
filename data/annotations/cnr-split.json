@@ -1,0 +1,25 @@
+{
+  "source": "CNR-EXT official patches and LABELS",
+  "samples": 2160,
+  "groups": {
+    "external/0/CNR-1": 120,
+    "external/0/CNR-2": 120,
+    "external/0/CNR-3": 120,
+    "external/0/CNR-4": 120,
+    "external/0/CNR-5": 120,
+    "external/0/CNR-6": 120,
+    "external/0/CNR-7": 120,
+    "external/0/CNR-8": 120,
+    "external/0/CNR-9": 120,
+    "external/1/CNR-1": 120,
+    "external/1/CNR-2": 120,
+    "external/1/CNR-3": 120,
+    "external/1/CNR-4": 120,
+    "external/1/CNR-5": 120,
+    "external/1/CNR-6": 120,
+    "external/1/CNR-7": 120,
+    "external/1/CNR-8": 120,
+    "external/1/CNR-9": 120
+  },
+  "split_sha256": "512fe2bf0b9af83a5e3069a1cfdbaf0f6297b83f66e3884fba51771bf5fc120d"
+}

@@ -1,0 +1,19 @@
+{
+  "compressed_bytes_read": 1383690240,
+  "grouping": "PUC held out; UFPR grouped by acquisition day; SHA256 duplicates removed",
+  "source": "official PKLot release, PKLotSegmented JPEGs",
+  "samples": 7906,
+  "groups": {
+    "test/0/PUC": 650,
+    "test/1/PUC": 650,
+    "train/0/UFPR04": 1400,
+    "train/0/UFPR05": 1400,
+    "train/1/UFPR04": 1400,
+    "train/1/UFPR05": 1400,
+    "validation/0/UFPR04": 232,
+    "validation/0/UFPR05": 271,
+    "validation/1/UFPR04": 232,
+    "validation/1/UFPR05": 271
+  },
+  "split_sha256": "f1ea421417d5e2a17c438e39a2ea040ce7441baf0c049c1ab467a3529dbf2b2f"
+}

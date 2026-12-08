@@ -1,0 +1,1322 @@
+{
+  "PKLot validation": {
+    "binary_0_5": {
+      "overall": {
+        "matrix": {
+          "free": {
+            "free": 494,
+            "occupied": 9,
+            "unknown": 0
+          },
+          "occupied": {
+            "free": 2,
+            "occupied": 501,
+            "unknown": 0
+          },
+          "unknown": {
+            "free": 0,
+            "occupied": 0,
+            "unknown": 0
+          }
+        },
+        "classes": {
+          "free": {
+            "precision": 0.9959677419354839,
+            "recall": 0.9821073558648111,
+            "f1": 0.988988988988989,
+            "support": 503
+          },
+          "occupied": {
+            "precision": 0.9823529411764705,
+            "recall": 0.9960238568588469,
+            "f1": 0.9891411648568608,
+            "support": 503
+          }
+        },
+        "macro_f1": 0.9890650769229249,
+        "evaluated": 1006,
+        "unknown_truth": 0,
+        "unknown_predictions": 0,
+        "unknown_rate": 0.0,
+        "false_free": {
+          "count": 2,
+          "denominator": 496,
+          "rate": 0.004032258064516129
+        }
+      },
+      "cameras": {
+        "UFPR04": {
+          "matrix": {
+            "free": {
+              "free": 230,
+              "occupied": 2,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 0,
+              "occupied": 232,
+              "unknown": 0
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 1.0,
+              "recall": 0.9913793103448276,
+              "f1": 0.9956709956709957,
+              "support": 232
+            },
+            "occupied": {
+              "precision": 0.9914529914529915,
+              "recall": 1.0,
+              "f1": 0.9957081545064378,
+              "support": 232
+            }
+          },
+          "macro_f1": 0.9956895750887167,
+          "evaluated": 464,
+          "unknown_truth": 0,
+          "unknown_predictions": 0,
+          "unknown_rate": 0.0,
+          "false_free": {
+            "count": 0,
+            "denominator": 230,
+            "rate": 0.0
+          }
+        },
+        "UFPR05": {
+          "matrix": {
+            "free": {
+              "free": 264,
+              "occupied": 7,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 2,
+              "occupied": 269,
+              "unknown": 0
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9924812030075187,
+              "recall": 0.974169741697417,
+              "f1": 0.9832402234636871,
+              "support": 271
+            },
+            "occupied": {
+              "precision": 0.9746376811594203,
+              "recall": 0.992619926199262,
+              "f1": 0.9835466179159049,
+              "support": 271
+            }
+          },
+          "macro_f1": 0.9833934206897961,
+          "evaluated": 542,
+          "unknown_truth": 0,
+          "unknown_predictions": 0,
+          "unknown_rate": 0.0,
+          "false_free": {
+            "count": 2,
+            "denominator": 266,
+            "rate": 0.007518796992481203
+          }
+        }
+      }
+    },
+    "with_abstention": {
+      "overall": {
+        "matrix": {
+          "free": {
+            "free": 490,
+            "occupied": 8,
+            "unknown": 5
+          },
+          "occupied": {
+            "free": 1,
+            "occupied": 495,
+            "unknown": 7
+          },
+          "unknown": {
+            "free": 0,
+            "occupied": 0,
+            "unknown": 0
+          }
+        },
+        "classes": {
+          "free": {
+            "precision": 0.9979633401221996,
+            "recall": 0.974155069582505,
+            "f1": 0.9859154929577465,
+            "support": 503
+          },
+          "occupied": {
+            "precision": 0.9840954274353877,
+            "recall": 0.9840954274353877,
+            "f1": 0.9840954274353877,
+            "support": 503
+          }
+        },
+        "macro_f1": 0.9850054601965671,
+        "evaluated": 1006,
+        "unknown_truth": 0,
+        "unknown_predictions": 12,
+        "unknown_rate": 0.011928429423459244,
+        "false_free": {
+          "count": 1,
+          "denominator": 491,
+          "rate": 0.002036659877800407
+        }
+      },
+      "cameras": {
+        "UFPR04": {
+          "matrix": {
+            "free": {
+              "free": 228,
+              "occupied": 1,
+              "unknown": 3
+            },
+            "occupied": {
+              "free": 0,
+              "occupied": 230,
+              "unknown": 2
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 1.0,
+              "recall": 0.9827586206896551,
+              "f1": 0.991304347826087,
+              "support": 232
+            },
+            "occupied": {
+              "precision": 0.9956709956709957,
+              "recall": 0.9913793103448276,
+              "f1": 0.9935205183585313,
+              "support": 232
+            }
+          },
+          "macro_f1": 0.9924124330923092,
+          "evaluated": 464,
+          "unknown_truth": 0,
+          "unknown_predictions": 5,
+          "unknown_rate": 0.010775862068965518,
+          "false_free": {
+            "count": 0,
+            "denominator": 228,
+            "rate": 0.0
+          }
+        },
+        "UFPR05": {
+          "matrix": {
+            "free": {
+              "free": 262,
+              "occupied": 7,
+              "unknown": 2
+            },
+            "occupied": {
+              "free": 1,
+              "occupied": 265,
+              "unknown": 5
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9961977186311787,
+              "recall": 0.966789667896679,
+              "f1": 0.9812734082397003,
+              "support": 271
+            },
+            "occupied": {
+              "precision": 0.9742647058823529,
+              "recall": 0.977859778597786,
+              "f1": 0.9760589318600368,
+              "support": 271
+            }
+          },
+          "macro_f1": 0.9786661700498686,
+          "evaluated": 542,
+          "unknown_truth": 0,
+          "unknown_predictions": 7,
+          "unknown_rate": 0.012915129151291513,
+          "false_free": {
+            "count": 1,
+            "denominator": 263,
+            "rate": 0.0038022813688212928
+          }
+        }
+      }
+    }
+  },
+  "PKLot PUC test": {
+    "binary_0_5": {
+      "overall": {
+        "matrix": {
+          "free": {
+            "free": 646,
+            "occupied": 4,
+            "unknown": 0
+          },
+          "occupied": {
+            "free": 1,
+            "occupied": 649,
+            "unknown": 0
+          },
+          "unknown": {
+            "free": 0,
+            "occupied": 0,
+            "unknown": 0
+          }
+        },
+        "classes": {
+          "free": {
+            "precision": 0.9984544049459042,
+            "recall": 0.9938461538461538,
+            "f1": 0.9961449498843485,
+            "support": 650
+          },
+          "occupied": {
+            "precision": 0.9938744257274119,
+            "recall": 0.9984615384615385,
+            "f1": 0.9961627014581734,
+            "support": 650
+          }
+        },
+        "macro_f1": 0.996153825671261,
+        "evaluated": 1300,
+        "unknown_truth": 0,
+        "unknown_predictions": 0,
+        "unknown_rate": 0.0,
+        "false_free": {
+          "count": 1,
+          "denominator": 647,
+          "rate": 0.0015455950540958269
+        }
+      },
+      "cameras": {
+        "PUC": {
+          "matrix": {
+            "free": {
+              "free": 646,
+              "occupied": 4,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 1,
+              "occupied": 649,
+              "unknown": 0
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9984544049459042,
+              "recall": 0.9938461538461538,
+              "f1": 0.9961449498843485,
+              "support": 650
+            },
+            "occupied": {
+              "precision": 0.9938744257274119,
+              "recall": 0.9984615384615385,
+              "f1": 0.9961627014581734,
+              "support": 650
+            }
+          },
+          "macro_f1": 0.996153825671261,
+          "evaluated": 1300,
+          "unknown_truth": 0,
+          "unknown_predictions": 0,
+          "unknown_rate": 0.0,
+          "false_free": {
+            "count": 1,
+            "denominator": 647,
+            "rate": 0.0015455950540958269
+          }
+        }
+      }
+    },
+    "with_abstention": {
+      "overall": {
+        "matrix": {
+          "free": {
+            "free": 636,
+            "occupied": 0,
+            "unknown": 14
+          },
+          "occupied": {
+            "free": 0,
+            "occupied": 642,
+            "unknown": 8
+          },
+          "unknown": {
+            "free": 0,
+            "occupied": 0,
+            "unknown": 0
+          }
+        },
+        "classes": {
+          "free": {
+            "precision": 1.0,
+            "recall": 0.9784615384615385,
+            "f1": 0.9891135303265941,
+            "support": 650
+          },
+          "occupied": {
+            "precision": 1.0,
+            "recall": 0.9876923076923076,
+            "f1": 0.9938080495356038,
+            "support": 650
+          }
+        },
+        "macro_f1": 0.991460789931099,
+        "evaluated": 1300,
+        "unknown_truth": 0,
+        "unknown_predictions": 22,
+        "unknown_rate": 0.016923076923076923,
+        "false_free": {
+          "count": 0,
+          "denominator": 636,
+          "rate": 0.0
+        }
+      },
+      "cameras": {
+        "PUC": {
+          "matrix": {
+            "free": {
+              "free": 636,
+              "occupied": 0,
+              "unknown": 14
+            },
+            "occupied": {
+              "free": 0,
+              "occupied": 642,
+              "unknown": 8
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 1.0,
+              "recall": 0.9784615384615385,
+              "f1": 0.9891135303265941,
+              "support": 650
+            },
+            "occupied": {
+              "precision": 1.0,
+              "recall": 0.9876923076923076,
+              "f1": 0.9938080495356038,
+              "support": 650
+            }
+          },
+          "macro_f1": 0.991460789931099,
+          "evaluated": 1300,
+          "unknown_truth": 0,
+          "unknown_predictions": 22,
+          "unknown_rate": 0.016923076923076923,
+          "false_free": {
+            "count": 0,
+            "denominator": 636,
+            "rate": 0.0
+          }
+        }
+      }
+    }
+  },
+  "CNR-EXT external": {
+    "binary_0_5": {
+      "overall": {
+        "matrix": {
+          "free": {
+            "free": 1050,
+            "occupied": 30,
+            "unknown": 0
+          },
+          "occupied": {
+            "free": 98,
+            "occupied": 982,
+            "unknown": 0
+          },
+          "unknown": {
+            "free": 0,
+            "occupied": 0,
+            "unknown": 0
+          }
+        },
+        "classes": {
+          "free": {
+            "precision": 0.9146341463414634,
+            "recall": 0.9722222222222222,
+            "f1": 0.9425493716337523,
+            "support": 1080
+          },
+          "occupied": {
+            "precision": 0.9703557312252964,
+            "recall": 0.9092592592592592,
+            "f1": 0.9388145315487572,
+            "support": 1080
+          }
+        },
+        "macro_f1": 0.9406819515912548,
+        "evaluated": 2160,
+        "unknown_truth": 0,
+        "unknown_predictions": 0,
+        "unknown_rate": 0.0,
+        "false_free": {
+          "count": 98,
+          "denominator": 1148,
+          "rate": 0.08536585365853659
+        }
+      },
+      "cameras": {
+        "CNR-1": {
+          "matrix": {
+            "free": {
+              "free": 114,
+              "occupied": 6,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 28,
+              "occupied": 92,
+              "unknown": 0
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.8028169014084507,
+              "recall": 0.95,
+              "f1": 0.8702290076335878,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9387755102040817,
+              "recall": 0.7666666666666667,
+              "f1": 0.8440366972477065,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.8571328524406472,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 0,
+          "unknown_rate": 0.0,
+          "false_free": {
+            "count": 28,
+            "denominator": 142,
+            "rate": 0.19718309859154928
+          }
+        },
+        "CNR-2": {
+          "matrix": {
+            "free": {
+              "free": 118,
+              "occupied": 2,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 6,
+              "occupied": 114,
+              "unknown": 0
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9516129032258065,
+              "recall": 0.9833333333333333,
+              "f1": 0.9672131147540983,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9827586206896551,
+              "recall": 0.95,
+              "f1": 0.9661016949152542,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9666574048346763,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 0,
+          "unknown_rate": 0.0,
+          "false_free": {
+            "count": 6,
+            "denominator": 124,
+            "rate": 0.04838709677419355
+          }
+        },
+        "CNR-3": {
+          "matrix": {
+            "free": {
+              "free": 117,
+              "occupied": 3,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 18,
+              "occupied": 102,
+              "unknown": 0
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.8666666666666667,
+              "recall": 0.975,
+              "f1": 0.9176470588235294,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9714285714285714,
+              "recall": 0.85,
+              "f1": 0.9066666666666666,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.912156862745098,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 0,
+          "unknown_rate": 0.0,
+          "false_free": {
+            "count": 18,
+            "denominator": 135,
+            "rate": 0.13333333333333333
+          }
+        },
+        "CNR-4": {
+          "matrix": {
+            "free": {
+              "free": 118,
+              "occupied": 2,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 4,
+              "occupied": 116,
+              "unknown": 0
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9672131147540983,
+              "recall": 0.9833333333333333,
+              "f1": 0.9752066115702479,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9830508474576272,
+              "recall": 0.9666666666666667,
+              "f1": 0.9747899159663865,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9749982637683172,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 0,
+          "unknown_rate": 0.0,
+          "false_free": {
+            "count": 4,
+            "denominator": 122,
+            "rate": 0.03278688524590164
+          }
+        },
+        "CNR-5": {
+          "matrix": {
+            "free": {
+              "free": 120,
+              "occupied": 0,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 7,
+              "occupied": 113,
+              "unknown": 0
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9448818897637795,
+              "recall": 1.0,
+              "f1": 0.97165991902834,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 1.0,
+              "recall": 0.9416666666666667,
+              "f1": 0.9699570815450643,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9708085002867022,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 0,
+          "unknown_rate": 0.0,
+          "false_free": {
+            "count": 7,
+            "denominator": 127,
+            "rate": 0.05511811023622047
+          }
+        },
+        "CNR-6": {
+          "matrix": {
+            "free": {
+              "free": 116,
+              "occupied": 4,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 7,
+              "occupied": 113,
+              "unknown": 0
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.943089430894309,
+              "recall": 0.9666666666666667,
+              "f1": 0.9547325102880658,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9658119658119658,
+              "recall": 0.9416666666666667,
+              "f1": 0.9535864978902954,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9541595040891806,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 0,
+          "unknown_rate": 0.0,
+          "false_free": {
+            "count": 7,
+            "denominator": 123,
+            "rate": 0.056910569105691054
+          }
+        },
+        "CNR-7": {
+          "matrix": {
+            "free": {
+              "free": 117,
+              "occupied": 3,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 11,
+              "occupied": 109,
+              "unknown": 0
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9140625,
+              "recall": 0.975,
+              "f1": 0.9435483870967742,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9732142857142857,
+              "recall": 0.9083333333333333,
+              "f1": 0.9396551724137931,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9416017797552837,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 0,
+          "unknown_rate": 0.0,
+          "false_free": {
+            "count": 11,
+            "denominator": 128,
+            "rate": 0.0859375
+          }
+        },
+        "CNR-8": {
+          "matrix": {
+            "free": {
+              "free": 115,
+              "occupied": 5,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 7,
+              "occupied": 113,
+              "unknown": 0
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9426229508196722,
+              "recall": 0.9583333333333334,
+              "f1": 0.9504132231404959,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9576271186440678,
+              "recall": 0.9416666666666667,
+              "f1": 0.9495798319327731,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9499965275366344,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 0,
+          "unknown_rate": 0.0,
+          "false_free": {
+            "count": 7,
+            "denominator": 122,
+            "rate": 0.05737704918032787
+          }
+        },
+        "CNR-9": {
+          "matrix": {
+            "free": {
+              "free": 115,
+              "occupied": 5,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 10,
+              "occupied": 110,
+              "unknown": 0
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.92,
+              "recall": 0.9583333333333334,
+              "f1": 0.9387755102040817,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9565217391304348,
+              "recall": 0.9166666666666666,
+              "f1": 0.9361702127659575,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9374728614850196,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 0,
+          "unknown_rate": 0.0,
+          "false_free": {
+            "count": 10,
+            "denominator": 125,
+            "rate": 0.08
+          }
+        }
+      }
+    },
+    "with_abstention": {
+      "overall": {
+        "matrix": {
+          "free": {
+            "free": 1029,
+            "occupied": 10,
+            "unknown": 41
+          },
+          "occupied": {
+            "free": 63,
+            "occupied": 942,
+            "unknown": 75
+          },
+          "unknown": {
+            "free": 0,
+            "occupied": 0,
+            "unknown": 0
+          }
+        },
+        "classes": {
+          "free": {
+            "precision": 0.9423076923076923,
+            "recall": 0.9527777777777777,
+            "f1": 0.9475138121546961,
+            "support": 1080
+          },
+          "occupied": {
+            "precision": 0.9894957983193278,
+            "recall": 0.8722222222222222,
+            "f1": 0.9271653543307087,
+            "support": 1080
+          }
+        },
+        "macro_f1": 0.9373395832427024,
+        "evaluated": 2160,
+        "unknown_truth": 0,
+        "unknown_predictions": 116,
+        "unknown_rate": 0.053703703703703705,
+        "false_free": {
+          "count": 63,
+          "denominator": 1092,
+          "rate": 0.057692307692307696
+        }
+      },
+      "cameras": {
+        "CNR-1": {
+          "matrix": {
+            "free": {
+              "free": 112,
+              "occupied": 5,
+              "unknown": 3
+            },
+            "occupied": {
+              "free": 17,
+              "occupied": 82,
+              "unknown": 21
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.8682170542635659,
+              "recall": 0.9333333333333333,
+              "f1": 0.8995983935742972,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9425287356321839,
+              "recall": 0.6833333333333333,
+              "f1": 0.7922705314009661,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.8459344624876317,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 24,
+          "unknown_rate": 0.1,
+          "false_free": {
+            "count": 17,
+            "denominator": 129,
+            "rate": 0.13178294573643412
+          }
+        },
+        "CNR-2": {
+          "matrix": {
+            "free": {
+              "free": 117,
+              "occupied": 1,
+              "unknown": 2
+            },
+            "occupied": {
+              "free": 4,
+              "occupied": 111,
+              "unknown": 5
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9669421487603306,
+              "recall": 0.975,
+              "f1": 0.970954356846473,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9910714285714286,
+              "recall": 0.925,
+              "f1": 0.9568965517241379,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9639254542853055,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 7,
+          "unknown_rate": 0.029166666666666667,
+          "false_free": {
+            "count": 4,
+            "denominator": 121,
+            "rate": 0.03305785123966942
+          }
+        },
+        "CNR-3": {
+          "matrix": {
+            "free": {
+              "free": 115,
+              "occupied": 0,
+              "unknown": 5
+            },
+            "occupied": {
+              "free": 10,
+              "occupied": 100,
+              "unknown": 10
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.92,
+              "recall": 0.9583333333333334,
+              "f1": 0.9387755102040817,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 1.0,
+              "recall": 0.8333333333333334,
+              "f1": 0.9090909090909091,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9239332096474954,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 15,
+          "unknown_rate": 0.0625,
+          "false_free": {
+            "count": 10,
+            "denominator": 125,
+            "rate": 0.08
+          }
+        },
+        "CNR-4": {
+          "matrix": {
+            "free": {
+              "free": 118,
+              "occupied": 2,
+              "unknown": 0
+            },
+            "occupied": {
+              "free": 1,
+              "occupied": 111,
+              "unknown": 8
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9915966386554622,
+              "recall": 0.9833333333333333,
+              "f1": 0.9874476987447699,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9823008849557522,
+              "recall": 0.925,
+              "f1": 0.9527896995708155,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9701186991577927,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 8,
+          "unknown_rate": 0.03333333333333333,
+          "false_free": {
+            "count": 1,
+            "denominator": 119,
+            "rate": 0.008403361344537815
+          }
+        },
+        "CNR-5": {
+          "matrix": {
+            "free": {
+              "free": 119,
+              "occupied": 0,
+              "unknown": 1
+            },
+            "occupied": {
+              "free": 4,
+              "occupied": 108,
+              "unknown": 8
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.967479674796748,
+              "recall": 0.9916666666666667,
+              "f1": 0.9794238683127572,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1": 0.9473684210526315,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9633961446826944,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 9,
+          "unknown_rate": 0.0375,
+          "false_free": {
+            "count": 4,
+            "denominator": 123,
+            "rate": 0.032520325203252036
+          }
+        },
+        "CNR-6": {
+          "matrix": {
+            "free": {
+              "free": 111,
+              "occupied": 1,
+              "unknown": 8
+            },
+            "occupied": {
+              "free": 6,
+              "occupied": 111,
+              "unknown": 3
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9487179487179487,
+              "recall": 0.925,
+              "f1": 0.9367088607594937,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9910714285714286,
+              "recall": 0.925,
+              "f1": 0.9568965517241379,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9468027062418158,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 11,
+          "unknown_rate": 0.04583333333333333,
+          "false_free": {
+            "count": 6,
+            "denominator": 117,
+            "rate": 0.05128205128205128
+          }
+        },
+        "CNR-7": {
+          "matrix": {
+            "free": {
+              "free": 111,
+              "occupied": 0,
+              "unknown": 9
+            },
+            "occupied": {
+              "free": 7,
+              "occupied": 106,
+              "unknown": 7
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.940677966101695,
+              "recall": 0.925,
+              "f1": 0.9327731092436975,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 1.0,
+              "recall": 0.8833333333333333,
+              "f1": 0.9380530973451328,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9354131032944151,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 16,
+          "unknown_rate": 0.06666666666666667,
+          "false_free": {
+            "count": 7,
+            "denominator": 118,
+            "rate": 0.059322033898305086
+          }
+        },
+        "CNR-8": {
+          "matrix": {
+            "free": {
+              "free": 114,
+              "occupied": 0,
+              "unknown": 6
+            },
+            "occupied": {
+              "free": 7,
+              "occupied": 111,
+              "unknown": 2
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9421487603305785,
+              "recall": 0.95,
+              "f1": 0.946058091286307,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 1.0,
+              "recall": 0.925,
+              "f1": 0.961038961038961,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.953548526162634,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 8,
+          "unknown_rate": 0.03333333333333333,
+          "false_free": {
+            "count": 7,
+            "denominator": 121,
+            "rate": 0.05785123966942149
+          }
+        },
+        "CNR-9": {
+          "matrix": {
+            "free": {
+              "free": 112,
+              "occupied": 1,
+              "unknown": 7
+            },
+            "occupied": {
+              "free": 7,
+              "occupied": 102,
+              "unknown": 11
+            },
+            "unknown": {
+              "free": 0,
+              "occupied": 0,
+              "unknown": 0
+            }
+          },
+          "classes": {
+            "free": {
+              "precision": 0.9411764705882353,
+              "recall": 0.9333333333333333,
+              "f1": 0.9372384937238494,
+              "support": 120
+            },
+            "occupied": {
+              "precision": 0.9902912621359223,
+              "recall": 0.85,
+              "f1": 0.9147982062780269,
+              "support": 120
+            }
+          },
+          "macro_f1": 0.9260183500009381,
+          "evaluated": 240,
+          "unknown_truth": 0,
+          "unknown_predictions": 18,
+          "unknown_rate": 0.075,
+          "false_free": {
+            "count": 7,
+            "denominator": 119,
+            "rate": 0.058823529411764705
+          }
+        }
+      }
+    }
+  }
+}
