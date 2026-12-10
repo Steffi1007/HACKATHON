@@ -63,6 +63,18 @@ uv run --no-sync python -m ml.evaluate_video
 
 Le manifeste PKLot livré fige le sous-ensemble utilisé. `python -m ml.datasets pklot --new-split` permet de préparer un autre tirage. `ml.assets verify` recalcule les empreintes des corpus téléchargés. Le fichier `models/occupancy.json` indique l’empreinte des poids, les seuils et la configuration de la campagne.
 
+### Notebook Jupyter
+
+[Entraînement et évaluation du modèle](notebooks/entrainement_parkai.ipynb) contient les exemples, courbes et résultats déjà calculés pour la présentation. Pour exécuter les cellules, ouvrir le notebook avec le Python de `.venv` dans VS Code ou lancer JupyterLab depuis la racine du dépôt sous PowerShell.
+
+```powershell
+uv sync --locked --group vision --inexact
+uv pip install --python .\.venv\Scripts\python.exe jupyterlab matplotlib
+.\.venv\Scripts\python.exe -m jupyterlab notebooks/entrainement_parkai.ipynb
+```
+
+La section **Relancer sur CPU** donne les commandes de préparation des données. Mettre `RELANCER_SUR_CPU = True` dans cette cellule pour entraîner le modèle et écrire les résultats de la relance dans `data/runtime/notebook-training/`.
+
 ### Tests
 
 Les tests Python et frontend s’exécutent depuis la racine du dépôt.
